@@ -327,6 +327,9 @@ test('o calendário abre no mês do próximo evento', () => {
   assert.deepEqual(initialCalendarMonth(seed, '2027-12-20'), { year: 2027, month: 12 });
   assert.match(publicJs, /Calendário/);
   assert.match(css, /\.cal-grid/);
+  assert.match(publicJs, /'proximo'/);
+  assert.match(publicJs, /'dia'/);
+  assert.match(publicJs, /'mes'/);
 });
 
 test('a página de organizar não é indexada e lista as categorias', () => {

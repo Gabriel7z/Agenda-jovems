@@ -115,11 +115,11 @@ function renderFeature(event, today) {
   return article;
 }
 
-function renderCard(event, today, featuredId, headingTag) {
+function renderCard(event, today, featuredId, headingTag, idPrefix) {
   const past = statusLabel(event, today) === 'Realizado';
   const article = el('article', {
     className: `card${past ? ' is-past' : ''}`,
-    attrs: { id: `evento-${event.id}` },
+    attrs: { id: `${idPrefix}-${event.id}` },
   });
   paintCategory(article, event.categoria);
   const body = el('div', { className: 'card-body' });
@@ -153,7 +153,7 @@ function renderUpcoming(view) {
   grid.append(renderFeature(first, view.today));
   if (rest.length) {
     const side = el('div', { className: 'upcoming-side' });
-    rest.forEach((event) => side.append(renderCard(event, view.today, view.featuredId, 'h3')));
+    rest.forEach((event) => side.append(renderCard(event, view.today, view.featuredId, 'h3', 'proximo')));
     grid.append(side);
   }
   section.append(grid);
@@ -259,7 +259,7 @@ function renderCalendar() {
   } else {
     const cards = el('div', { className: 'month-list' });
     dayEvents.forEach((event) => {
-      cards.append(renderCard(event, state.today, state.view.featuredId, 'h4'));
+      cards.append(renderCard(event, state.today, state.view.featuredId, 'h4', 'dia'));
     });
     detail.append(cards);
   }
@@ -280,7 +280,7 @@ function renderCalendar() {
   } else {
     const cards = el('div', { className: 'month-list' });
     monthEvents.forEach((event) => {
-      cards.append(renderCard(event, state.today, state.view.featuredId, 'h4'));
+      cards.append(renderCard(event, state.today, state.view.featuredId, 'h4', 'mes'));
     });
     monthBlock.append(cards);
   }

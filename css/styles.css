@@ -633,16 +633,17 @@ dialog p {
 }
 
 .cal-nav {
-  min-width: 6.4rem;
-  padding-inline: 0.7rem;
+  min-width: 5.4rem;
+  padding-inline: 0.55rem;
 }
 
 .cal-month {
   margin: 0;
   text-align: center;
   font-weight: 800;
-  font-size: 1.15rem;
+  font-size: clamp(0.95rem, 4.2vw, 1.15rem);
   letter-spacing: -0.02em;
+  line-height: 1.15;
 }
 
 .cal-layout {

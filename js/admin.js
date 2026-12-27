@@ -240,6 +240,7 @@ function onSubmitForm(event) {
       : 'Evento adicionado à lista. Toque em Salvar no site para o grupo ver.',
     'ok',
   );
+  formNote.scrollIntoView({ behavior: 'smooth', block: 'center' });
 }
 
 async function loadPublicFile() {

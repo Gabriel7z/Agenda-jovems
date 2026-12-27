@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#8d3416">
   <title>Organizar a agenda — Jovens Adesa 829</title>
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../css/styles.css?v=2">
+  <link rel="stylesheet" href="../css/styles.css?v=3">
 </head>
 <body class="pagina-organizar">
   <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -73,7 +73,8 @@
           <div class="field-pair">
             <div class="field">
               <label for="data">Data <span aria-hidden="true">*</span> <span class="sr-only">(obrigatório)</span></label>
-              <input id="data" name="data" type="date" required aria-describedby="erro-data">
+              <input id="data" name="data" type="date" required aria-describedby="dica-data erro-data">
+              <p class="hint" id="dica-data">Dia, mês e ano.</p>
               <p class="field-error" id="erro-data" hidden></p>
             </div>
             <div class="field">
@@ -141,6 +142,6 @@
       <button type="button" id="confirmar-exclusao" class="btn btn-danger">Excluir</button>
     </div>
   </dialog>
-  <script type="module" src="../js/admin.js?v=2"></script>
+  <script type="module" src="../js/admin.js?v=3"></script>
 </body>
 </html>
