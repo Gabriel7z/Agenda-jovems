@@ -227,8 +227,9 @@ function onSubmitForm(event) {
   const names = Object.keys(errors);
   if (names.length) {
     names.forEach((name) => setFieldError(name, errors[name]));
-    field(names[0]).focus();
     showNote(formNote, 'Faltam dados obrigatórios. Veja os avisos em vermelho.', 'bad');
+    field(names[0]).scrollIntoView({ behavior: 'smooth', block: 'center' });
+    field(names[0]).focus({ preventScroll: true });
     return;
   }
   const wasEditing = Boolean(state.editingId);
