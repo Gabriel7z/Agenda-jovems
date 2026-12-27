@@ -1,0 +1,49 @@
+name: Publicar a agenda
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Baixar os arquivos
+        uses: actions/checkout@v4
+
+      - name: Separar o site
+        run: |
+          mkdir -p _site/admin _site/css _site/js _site/data _site/fonts
+          cp index.html favicon.svg robots.txt og.png .nojekyll _site/
+          cp admin/index.html _site/admin/index.html
+          cp css/styles.css _site/css/styles.css
+          cp js/eventos.js js/github.js js/public.js js/admin.js _site/js/
+          cp data/eventos.json _site/data/eventos.json
+          cp fonts/nunito-latin.woff2 fonts/OFL.txt _site/fonts/
+
+      - name: Configurar o Pages
+        uses: actions/configure-pages@v6
+
+      - name: Enviar o site
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+          include-hidden-files: "true"
+
+      - name: Publicar
+        id: deployment
+        uses: actions/deploy-pages@v5

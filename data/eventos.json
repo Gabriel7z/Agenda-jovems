@@ -1,0 +1,76 @@
+[
+  {
+    "id": "exemplo-culto-fevereiro",
+    "titulo": "Exemplo: Culto de Jovens",
+    "data": "2027-02-06",
+    "horario": "19:30",
+    "local": "Templo Adesa 829",
+    "descricao": "Encontro para adoração, palavra e comunhão dos jovens.",
+    "categoria": "Culto de Jovens"
+  },
+  {
+    "id": "exemplo-ensaio-marco",
+    "titulo": "Exemplo: Ensaio do louvor",
+    "data": "2027-03-05",
+    "horario": "18:00",
+    "local": "Sala de música do templo",
+    "descricao": "Ensaio do ministério de louvor. Traga o instrumento, se tiver.",
+    "categoria": "Ensaio"
+  },
+  {
+    "id": "exemplo-evangelismo-abril",
+    "titulo": "Exemplo: Ação de evangelismo no bairro",
+    "data": "2027-04-17",
+    "horario": "15:00",
+    "local": "Praça central do bairro",
+    "descricao": "Saída pelo bairro para conversar e entregar convites do culto.",
+    "categoria": "Evangelismo"
+  },
+  {
+    "id": "exemplo-retiro-junho",
+    "titulo": "Exemplo: Retiro de jovens",
+    "data": "2027-06-11",
+    "dataFinal": "2027-06-13",
+    "horario": "17:00",
+    "local": "Sítio Recanto das Águas",
+    "descricao": "Fim de semana fora da cidade, com programação espiritual e recreação. Chegada na sexta.",
+    "categoria": "Retiro"
+  },
+  {
+    "id": "exemplo-congresso-agosto",
+    "titulo": "Exemplo: Congresso de jovens",
+    "data": "2027-08-06",
+    "dataFinal": "2027-08-08",
+    "horario": "19:00",
+    "local": "Centro de eventos da cidade",
+    "descricao": "Três dias de palestras, louvor e seminários com outros jovens.",
+    "categoria": "Congresso"
+  },
+  {
+    "id": "exemplo-confraternizacao-setembro",
+    "titulo": "Exemplo: Confraternização de aniversariantes",
+    "data": "2027-09-18",
+    "horario": "18:30",
+    "local": "Salão social do templo",
+    "descricao": "Momento de celebrar os aniversariantes do trimestre.",
+    "categoria": "Confraternização"
+  },
+  {
+    "id": "exemplo-culto-missoes-outubro",
+    "titulo": "Exemplo: Culto de missões",
+    "data": "2027-10-23",
+    "horario": "19:30",
+    "local": "Templo Adesa 829",
+    "descricao": "Culto especial com ênfase em missões e testemunhos.",
+    "categoria": "Culto de Jovens"
+  },
+  {
+    "id": "exemplo-gratidao-dezembro",
+    "titulo": "Exemplo: Noite de gratidão",
+    "data": "2027-12-11",
+    "horario": "19:00",
+    "local": "Templo Adesa 829",
+    "descricao": "Encerramento do ano com testemunhos, louvor e ceia.",
+    "categoria": "Outro"
+  }
+]
